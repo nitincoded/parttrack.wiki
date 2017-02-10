@@ -23,3 +23,5 @@ Sample application configuration (application.yml):
 To override Spring's logging, create logback.xml in the root of the resources; if Logback is available it is the first choice for Spring Boot.
 
 Note: Setting both logging.file and logging.path will cause Spring Boot to ignore both
+
+See: [[https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html]]
