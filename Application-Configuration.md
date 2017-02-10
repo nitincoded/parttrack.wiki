@@ -1,31 +1,25 @@
-Sample application configuration:
+Sample application configuration (application.properties):
 
 > logging.file = PartTrack.log
-> #logging.path = /tmp
-> #Note: Setting both file and path will cause Spring Boot to ignore both
-
-> #logging.level.=DEBUG #Root level
+> logging.level.=ERROR
 > logging.level.org.springframework.web=ERROR
 > logging.level.com.katkam=TRACE
-
-> # Logging pattern for the console
-> #logging.pattern.console= "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
-
-> # Logging pattern for file
-> #logging.pattern.file= "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+> logging.pattern.console= "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+> logging.pattern.file= "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
 
 
+Sample application configuration (application.yml):
 
-> #For all those who prefer yaml to properties
-> #application.yml
-> #logging:
-> #  level:
-> #    ROOT: DEBUG #Root level
-> #    org.springframework.web: ERROR
-> #    com.katkam: TRACE
-> #  pattern:
-> #    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
-> #    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
-> #  file: PartTrack.log
+> logging:
+>   level:
+>     ROOT: DEBUG #Root level
+>     org.springframework.web: ERROR
+>     com.katkam: TRACE
+>   pattern:
+>     console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+>     file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+>   path: /tmp
 
-> #To override Spring's logging, create logback.xml in the root of the resources. If Logback is available it is the first choice for Spring Boot
+To override Spring's logging, create logback.xml in the root of the resources; if Logback is available it is the first choice for Spring Boot.
+
+Note: Setting both logging.file and logging.path will cause Spring Boot to ignore both
