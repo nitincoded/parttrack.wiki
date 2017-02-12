@@ -34,3 +34,5 @@ dbdriver=com.mysql.jdbc.Driver
 jdbcurl=jdbc:mysql://localhost:3306/parttrack?serverTimezone=Asia/Dubai&user=root&password=pepsi
 dbdialect=org.hibernate.dialect.MySQLDialect
 ```
+
+The db.properties file is loaded using a FileInputStream object and the Properties.load method. See: [[https://www.mkyong.com/java/java-properties-file-examples/]]
