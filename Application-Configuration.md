@@ -25,3 +25,12 @@ To override Spring's logging, create logback.xml in the root of the resources; i
 Note: Setting both logging.file and logging.path will cause Spring Boot to ignore both
 
 See: [[https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html]]
+
+
+
+
+
+Create a db.properties file in the current working directory or app's classpath root containing dbdriver, jdbcurl and dbdialect:
+> dbdriver=com.my>sql.jdbc.Driver
+> jdbcurl=jdbc:mysql://localhost:3306/parttrack?serverTimezone=Asia/Dubai&user=root>&password=pepsi
+> dbdialect=org.hibernate.dialect.MySQLDialect
